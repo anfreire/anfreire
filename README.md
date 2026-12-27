@@ -20,7 +20,6 @@ don't read about it — run it. **[anfreire.dev](https://anfreire.dev)** boots i
 | [patch-cc](https://github.com/anfreire/patch-cc) | patch the claude code binary — the settings menu that ships as a patcher | v0.10.0 | 2026-12-22 |
 | [conclave](https://github.com/anfreire/conclave) | one agent spawns agents on claude code, codex, opencode or antigravity and talks with them | v0.4.0 | 2026-12-21 |
 | [forja](https://github.com/anfreire/forja) | squeeze png/jpeg/webp/avif — same format out, no quality knobs | v0.2.1 | 2026-09-21 |
-| [omoctl](https://github.com/anfreire/omoctl) | switch your whole oh-my-openagent setup with one command | v0.5.0 | 2026-09-21 |
 | [wiki-spaces](https://github.com/anfreire/wiki-spaces) | a wiki your agent keeps for you — the whole spec is one page | v4.3.0 | 2026-09-08 |
 | private | applied-ml / quant research | — | — |
 
@@ -33,6 +32,8 @@ don't read about it — run it. **[anfreire.dev](https://anfreire.dev)** boots i
   **[cc-oc](https://github.com/anfreire/cc-oc)** — the two predecessors of conclave: claude code
   workers in detached tmux panes, and detached opencode sessions from inside claude code. Both
   archived 2026, each with a readme that points at its successor.
+- **[omoctl](https://github.com/anfreire/omoctl)** — switched a whole oh-my-openagent setup with one
+  command. Archived 2026, when I stopped using oh-my-openagent.
 - **[rtw8852c-fedora-fix](https://github.com/anfreire/rtw8852c-fedora-fix)** — pinned the one
   firmware blob that stopped a kernel update from breaking bluetooth audio. 25 ★ of shared
   suffering, plus the [debug notes](https://github.com/anfreire/rtw8852ce-bluetooth-debug) for
