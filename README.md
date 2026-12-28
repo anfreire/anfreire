@@ -17,6 +17,7 @@ don't read about it — run it. **[anfreire.dev](https://anfreire.dev)** boots i
 
 | project | what it does | version | last updated |
 |---|---|---|---|
+| [cleave](https://github.com/anfreire/cleave) | run heavy jobs side by side on one linux machine, sharing its cpu, memory and gpu | v0.1.0 | 2026-12-27 |
 | [patch-cc](https://github.com/anfreire/patch-cc) | patch the claude code binary — the settings menu that ships as a patcher | v0.10.0 | 2026-12-22 |
 | [conclave](https://github.com/anfreire/conclave) | one agent spawns agents on claude code, codex, opencode or antigravity and talks with them | v0.4.0 | 2026-12-21 |
 | [forja](https://github.com/anfreire/forja) | squeeze png/jpeg/webp/avif — same format out, no quality knobs | v0.2.1 | 2026-09-21 |
